@@ -13,7 +13,7 @@
 
 
 ## 🧠 My Focus Areas
-- Software Development Engineering (SDE) internships
+- Software Development Engineering (SDE) internships   
 - AI/ML internships and research opportunities
 - Open-source contributions and collaboration
 - Hackathons and collaborative engineering projects
