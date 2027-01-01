@@ -1,106 +1,194 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=BISHAL%20SAHA&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
+<div align="center">
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=bishal2624">
-    <img src="https://komarev.com/ghpvc/?username=bishal2624&label=Profile%20views&color=00FFFF&style=flat-square" alt="bishal2624's profile views" />
-  </a>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,100:30363D&text=BISHAL%20SAHA&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
+
+<img src="https://komarev.com/ghpvc/?username=bishal2624&label=PROFILE%20VIEWS&color=8b949e&style=flat-square" />
+
+</div>
+
+---
+
+## ░ ABOUT ME
+
+<img align="right" width="150" src="https://github.com/bishal2624.png" />
+
+- 🎓 B.Tech Computer Engineering @ Pimpri Chinchwad University.
+- 🎓 BS Applied AI & Data Science @ IIT Jodhpur.
+- 🧠 Interested in Artificial Intelligence, Machine Learning, Computer Vision and Software Engineering.
+- 🚀 Building practical AI-powered applications and scalable backend systems.
+- 🌱 Currently strengthening my backend engineering and applied ML skills.
+- 🤝 Open-source contributor, hackathon enthusiast and developer community builder.
+
+<br clear="right"/>
+
+---
+
+## ░ CURRENT FOCUS
+
+- Software Development Engineering internships.
+- AI/ML internships and research opportunities.
+- Backend engineering and REST API development.
+- Open-source contributions.
+- Building production-oriented AI projects.
+
+---
+
+## ░ TECH STACK
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark"/>
 </p>
 
-## 📌 About Me
-- I'm pursuing a B.Tech in Computer Engineering at Pimpri Chinchwad University (PCU) and a BS in Applied AI and Data Science at IIT Jodhpur.
-- My interests span software engineering, artificial intelligence, machine learning, and full-stack development. I enjoy turning concepts into practical projects and learning through hands-on implementation.
-- I'm currently strengthening my skills in backend engineering, REST API development, relational databases, responsive frontend development, and applied AI. My goal is to build reliable, useful software while contributing to the developer community.
+### Frontend Development
 
-
-## 🧠 My Focus Areas
-- Software Development Engineering (SDE) internships   
-- AI/ML internships and research opportunities
-- Open-source contributions and collaboration
-- Hackathons and collaborative engineering projects
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/bishal2624">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=bishal2624&cache_seconds=7200&layout=compact&theme=nightowl&border_radius=10" alt="bishal2624's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=bishal2624&theme=nightowl&hide_border=true&cache_seconds=86400" alt="bishal2624's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=bishal2624&theme=nightowl&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="BISHAL SAHA's GitHub Trophies" />
-</p>
-<p align="center">
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
+<p>
+<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark"/>
 </p>
 
+### Backend Development
 
-## 🛠️ Languages & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,django,fastapi&theme=dark"/>
+</p>
 
-<h3 align="center">Programming Languages</h3>
+### AI / ML & Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark"/>
+</p>
+
+### DevOps & Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,aws,gcp,git&theme=dark"/>
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,figma,github&theme=dark"/>
+</p>
+
+---
+
+## ░ FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%">
+
+### 🚦 SkyFlow AI
+
+Aerial traffic intelligence platform using:
+
+- YOLO
+- ByteTrack
+- FastAPI
+- React
+
+</td>
+<td width="50%">
+
+### 🏔️ CivicaX
+
+Disaster intelligence platform focused on the Kedarnath basin.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🛡️ SafeRoute
+
+Route safety and intelligence project developed for Pune Hacks.
+
+</td>
+<td width="50%">
+
+### ⚖️ Mindspark AI
+
+Generative AI solution for understanding legal documents, extracting clauses and analysing risks.
+
+</td>
+</tr>
+</table>
+
+[Explore all repositories →](https://github.com/bishal2624?tab=repositories)
+
+---
+
+## ░ GITHUB STATISTICS
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" />
+
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=bishal2624&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=bishal2624&theme=github-dark-blue&hide_border=true"/>
 
 </p>
 
-<h3 align="center">Frontend</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />
+
+<img width="55%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bishal2624&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
 
 </p>
 
-<h3 align="center">Backend</h3>
+---
+
+## ░ CONTRIBUTION ACTIVITY
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;&nbsp;
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bishal2624&bg_color=0d1117&color=8b949e&line=39d353&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 </p>
 
-<h3 align="center">Database</h3>
+---
+
+## ░ GITHUB TROPHIES
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=bishal2624&theme=darkhub&no-frame=true&no-bg=true&margin-w=5&row=1"/>
 
 </p>
 
-<h3 align="center">DevOps & Cloud</h3>
+---
+
+## ░ CONNECT WITH ME
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="40" />
+
+<a href="https://www.linkedin.com/in/bishal-saha-iitj/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:bishalsahaa26@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://wa.me/919960085088">
+<img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
 
 </p>
 
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />
+---
 
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/bishal2624">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bishal2624&langs_count=8&layout=compact&theme=nightowl&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
+### Building. Learning. Contributing. Repeating.
 
-![Top language](https://stats.pphat.top/languages?username=bishal2624)
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:30363D&height=3&section=footer" width="100%"/>
 
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/bishal-saha-iitj/"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="BISHAL SAHA's LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="mailto:bishalsahaa26@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="BISHAL SAHA's Email"/></a>&nbsp;&nbsp;
-  <a href="https://wa.me/919960085088"><img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-</p>
+<sub>Thanks for visiting my profile! ⭐</sub>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
-
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+</div>
