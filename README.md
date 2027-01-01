@@ -1,159 +1,152 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,100:30363D&text=BISHAL%20SAHA&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>
+<img src="./assets/header.svg" width="100%" alt="Bishal Saha Pixel Art Header"/>
 
-<img src="https://komarev.com/ghpvc/?username=bishal2624&label=PROFILE%20VIEWS&color=8b949e&style=flat-square" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=bishal2624&label=PROFILE%20VIEWS&color=e52535&style=flat-square"/>
 
 </div>
 
 ---
 
-## ░ ABOUT ME
+## `01 / about.log`
 
-<img align="right" width="150" src="https://github.com/bishal2624.png" />
+<img src="./assets/about.svg" width="100%" alt="About me terminal card"/>
+
+### About Me
 
 - 🎓 B.Tech Computer Engineering @ Pimpri Chinchwad University.
-- 🎓 BS Applied AI & Data Science @ IIT Jodhpur.
-- 🧠 Interested in Artificial Intelligence, Machine Learning, Computer Vision and Software Engineering.
-- 🚀 Building practical AI-powered applications and scalable backend systems.
-- 🌱 Currently strengthening my backend engineering and applied ML skills.
-- 🤝 Open-source contributor, hackathon enthusiast and developer community builder.
+- 🎓 BS Artificial Intelligence & Data Science @ IIT Jodhpur.
+- 🧠 Passionate about AI/ML, Computer Vision and Software Engineering.
+- 🚀 Building intelligent applications and scalable backend systems.
+- 🌱 Exploring advanced Machine Learning, Backend Engineering and Generative AI.
+- 🤝 Open-source contributor and developer community enthusiast.
 
-<br clear="right"/>
+### Community & Leadership
 
----
-
-## ░ CURRENT FOCUS
-
-- Software Development Engineering internships.
-- AI/ML internships and research opportunities.
-- Backend engineering and REST API development.
-- Open-source contributions.
-- Building production-oriented AI projects.
+- Technical Team Lead — AWS Student Builder Group, IIT Jodhpur.
+- AI/ML Lead — Microsoft Learn Student Ambassadors, PCU.
+- Community Management — KUG Pune.
+- Open Source Mentor and Contributor.
+- Participated in multiple hackathons and developer community initiatives.
 
 ---
 
-## ░ TECH STACK
+## `02 / stack.sh`
+
+<img src="./assets/stack.svg" width="100%" alt="Pixel technology stack"/>
 
 ### Programming Languages
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark"/>
 </p>
 
 ### Frontend Development
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=react,html,css&theme=dark"/>
 </p>
 
 ### Backend Development
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,django,fastapi&theme=dark"/>
 </p>
 
 ### AI / ML & Data Science
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
 </p>
 
 ### Databases
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark"/>
 </p>
 
-### DevOps & Cloud
+### Cloud, DevOps & Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=docker,aws,gcp,git&theme=dark"/>
-</p>
-
-### Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,figma,github&theme=dark"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,github,vscode,figma&theme=dark"/>
 </p>
 
 ---
 
-## ░ FEATURED PROJECTS
+## `03 / github-stats.json`
 
-<table>
-<tr>
-<td width="50%">
+<img src="./assets/stats.svg" width="100%" alt="Pixel GitHub statistics"/>
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=bishal2624&show_icons=true&theme=github_dark&hide_border=true"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=bishal2624&theme=github-dark-blue&hide_border=true"/>
+</p>
+
+<p align="center">
+<img width="55%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bishal2624&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
+</p>
+
+---
+
+## `04 / language-distribution`
+
+<img src="./assets/languages.svg" width="100%" alt="100 square programming language distribution"/>
+
+---
+
+## `05 / contribution-history`
+
+<img src="./assets/streak.svg" width="100%" alt="Pixel contribution calendar and streak"/>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bishal2624&bg_color=0d1117&color=e6edf3&line=e52535&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+</p>
+
+---
+
+## `06 / featured-projects`
+
+<img src="./assets/projects.svg" width="100%" alt="Pixel project showcase"/>
 
 ### 🚦 SkyFlow AI
 
-Aerial traffic intelligence platform using:
+Aerial traffic intelligence and analysis platform.
 
-- YOLO
-- ByteTrack
-- FastAPI
-- React
-
-</td>
-<td width="50%">
+- YOLO-based object detection.
+- ByteTrack object tracking.
+- FastAPI backend.
+- React frontend.
 
 ### 🏔️ CivicaX
 
 Disaster intelligence platform focused on the Kedarnath basin.
 
-</td>
-</tr>
-<tr>
-<td width="50%">
-
 ### 🛡️ SafeRoute
 
-Route safety and intelligence project developed for Pune Hacks.
-
-</td>
-<td width="50%">
+Safety-oriented route intelligence project developed for Pune Hacks.
 
 ### ⚖️ Mindspark AI
 
-Generative AI solution for understanding legal documents, extracting clauses and analysing risks.
+Generative AI solution for understanding legal documents.
 
-</td>
-</tr>
-</table>
-
-[Explore all repositories →](https://github.com/bishal2624?tab=repositories)
-
----
-
-## ░ GITHUB STATISTICS
+- Document summarisation.
+- Key clause extraction.
+- Risk analysis.
+- Interactive document Q&A.
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=bishal2624&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=bishal2624&theme=github-dark-blue&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="55%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bishal2624&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
+<a href="https://github.com/bishal2624?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-e52535?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </p>
 
 ---
 
-## ░ CONTRIBUTION ACTIVITY
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bishal2624&bg_color=0d1117&color=8b949e&line=39d353&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-</p>
-
----
-
-## ░ GITHUB TROPHIES
+## `07 / achievements.log`
 
 <p align="center">
 
@@ -161,34 +154,46 @@ Generative AI solution for understanding legal documents, extracting clauses and
 
 </p>
 
+- 4th Rank — ICPC RSU Intercontinental 2026.
+- 5× Open Source Contributor.
+- Technical Team Lead — AWS Student Builder Group, IIT Jodhpur.
+- AI/ML Lead — MLSA PCU.
+- Open Source Mentor.
+
 ---
 
-## ░ CONNECT WITH ME
+## `08 / connect.sh`
 
 <p align="center">
 
+<a href="https://github.com/bishal2624">
+<img src="https://img.shields.io/badge/GITHUB-bishal2624-e52535?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 <a href="https://www.linkedin.com/in/bishal-saha-iitj/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-e52535?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:bishalsahaa26@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-e52535?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://wa.me/919960085088">
-<img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/WHATSAPP-CONNECT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 </p>
 
 ---
 
+<img src="./assets/footer.svg" width="100%" alt="Pixel progress footer"/>
+
 <div align="center">
 
-### Building. Learning. Contributing. Repeating.
+### `> Everything up-to-date.`
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:30363D&height=3&section=footer" width="100%"/>
+**BUILD. LEARN. BREAK. REBUILD.**
 
-<sub>Thanks for visiting my profile! ⭐</sub>
+<sub>Designed with contribution squares · Powered by curiosity.</sub>
 
 </div>
